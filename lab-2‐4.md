@@ -1,3 +1,5 @@
+Link with iimages: https://docs.google.com/document/d/1FkAmutww8FV7TuyJYYtfOECjLVY8VXx3pd-bd1dD9M4/edit?tab=t.0
+
 This lab was focused on configuring basic networks in PacketTracer. I found some parts easy and some parts not so easy. I didn’t know what a RIP was.
 
 RIP (Routing Information Protocol) is a protocol that helps routers find the best paths for sending data over a network. 
