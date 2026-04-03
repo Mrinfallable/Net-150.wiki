@@ -31,6 +31,7 @@ ip route 10.10.20.2 255.255.255.0 10.10.10.1
 ip route 192.168.20.0 255.255.255.0 10.10.10.1
     4. Configure R3 with proper routing commands
     5. Ping the different PC's, are they able to communicate? Show screenshot of successful pings
+<img width="712" height="112" alt="anything" src="https://github.com/user-attachments/assets/3fb59500-4b1c-488f-a66f-f64656000244" />
 
 
     6. Go to R1 and type "exit" to leave config mode.  The run the following command
