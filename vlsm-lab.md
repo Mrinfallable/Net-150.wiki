@@ -1,5 +1,5 @@
 Deliverable 2:
-Using your chart from Deliverable 1, build this network using the starter file:[ net150Lab6.1.Starter.pkt](https://champlain.instructure.com/courses/2616866/files/387797911?wrap=1)[ Download net150Lab6.1.Starter.pkt](https://champlain.instructure.com/courses/2616866/files/387797911/download?download_frd=1)
+Using your chart from Deliverable 1, build this network using the starter file:<img width="512" height="258" alt="image" src="https://github.com/user-attachments/assets/b8b79b81-d4ff-4780-b92b-d234826f1e85" />
 You will be required to add two PCs to each switch. One PC should be set to the 2nd available IP in the subnet (The default gateway uses the 1st available) and the 2nd PC should use the last valid IP in the subnet.
 
 
